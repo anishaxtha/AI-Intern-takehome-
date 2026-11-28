@@ -33,11 +33,9 @@ def get_fallback_documents():
 
 
 
-def fetch_posts():
+def fetch_posts(API_URL):
     try:
         logging.info("Starting API request...")
-
-
         response = requests.get(API_URL, timeout=10)
 
         response.raise_for_status()
